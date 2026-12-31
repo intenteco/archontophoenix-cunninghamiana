@@ -3,7 +3,7 @@
   "name": "archontophoenix-cunninghamiana",
   "domain": "biosphere",
   "work_packet": "TW-26",
-  "entity_iri": "https://ecopunk.org/entity/taxa/archontophoenix-cunninghamiana",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/archontophoenix-cunninghamiana",
   "entry_source": "source/archontophoenix-cunninghamiana.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

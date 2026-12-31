@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 902016,
-    "path": "\\\\?\\C:\\github\\eco-intent\\archontophoenix-cunninghamiana\\dist\\archontophoenix-cunninghamiana.10d",
+    "path": "\\/?/<workspace>/eco-intent/archontophoenix-cunninghamiana/dist/archontophoenix-cunninghamiana.10d",
     "sha256": "b4b9279c17d34e2b563d41df54948c549ed8e0701dd3865c3b6d8db0ca2035ca"
   },
   "textures": {

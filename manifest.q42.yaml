@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/archontophoenix-cunninghamiana"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/archontophoenix-cunninghamiana"
 "@type": "HypermediaAssetManifest"
 name: "archontophoenix-cunninghamiana"
 slug: "archontophoenix-cunninghamiana"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:1887fd8fb9b22bfacd456d6317daba5d0f984ed287a579cddcd885669ee5e2fd"
   pre_upgrade_sha256: "1887fd8fb9b22bfacd456d6317daba5d0f984ed287a579cddcd885669ee5e2fd"
+
+spatial_boundaries:
+  aabb_min_m: [-4.1822, -0.001, -4.1937]
+  aabb_max_m: [4.184, 15.0077, 4.1827]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"
