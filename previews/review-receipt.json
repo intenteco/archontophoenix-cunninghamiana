@@ -2,24 +2,24 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      4.183300018310547,
-      15.006083488464355,
-      4.182889938354492
+      4.183656215667725,
+      15.007776260375977,
+      4.180269718170166
     ],
     "bounds_min": [
-      -4.182390213012695,
-      0.0,
-      -4.193160057067871
+      -4.177783012390137,
+      0.00015917516429908574,
+      -4.192898750305176
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 26.970813751220703,
+    "camera_distance": 26.968109130859375,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
-      0.00045490264892578125,
-      7.503041744232178,
-      -0.005135059356689453
+      0.0029366016387939453,
+      7.503967761993408,
+      -0.006314516067504883
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 64,
     "lighting": {
@@ -44,80 +44,80 @@
     },
     "materials": "canonical-MAT1",
     "normals": "authored",
-    "requested_camera_distance": 26.970813751220703,
+    "requested_camera_distance": 26.968109130859375,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
-    "triangle_count": 65996,
-    "vertex_count": 33560,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 8982,
+    "vertex_count": 5053,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 902016,
-    "path": "\\/?/<workspace>/eco-intent/archontophoenix-cunninghamiana/dist/archontophoenix-cunninghamiana.10d",
-    "sha256": "b4b9279c17d34e2b563d41df54948c549ed8e0701dd3865c3b6d8db0ca2035ca"
+    "bytes": 1384000,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\archontophoenix-cunninghamiana\\subd_production16\\export\\archontophoenix-cunninghamiana-pbr.10d",
+    "sha256": "50334badf159769f48a53b40d7fc9618a44de73180641e5acdecc347d927b816"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 131909,
-      "camera_distance_applied": 26.970813751220703,
-      "camera_distance_requested": 26.970813751220703,
+      "bytes": 4746592,
+      "camera_distance_applied": 26.968109130859375,
+      "camera_distance_requested": 26.968109130859375,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
-        0.00045490264892578125,
-        7.503041744232178,
-        -0.005135059356689453
+        0.0029366016387939453,
+        7.503967761993408,
+        -0.006314516067504883
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "5b5ed4e08eae793568120668d887e254c6f7ab3b40b0de169dde6dff6fc0bbc6",
+      "sha256": "5c00922710ccae68036c266f36750041e8ad23b0e634e128b334c6db91b85587",
       "width": 2048
     },
     {
-      "bytes": 160994,
-      "camera_distance_applied": 26.970813751220703,
-      "camera_distance_requested": 26.970813751220703,
+      "bytes": 4768962,
+      "camera_distance_applied": 26.968109130859375,
+      "camera_distance_requested": 26.968109130859375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.00045490264892578125,
-        7.503041744232178,
-        -0.005135059356689453
+        0.0029366016387939453,
+        7.503967761993408,
+        -0.006314516067504883
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "39a605e75ae5c9b4367f3aa368206031542e704d508d8d0d2357f23ae4ec0dda",
+      "sha256": "de3c79a90dece32394ab99db7f1ce8bd7c04ef1e48fcbbde5e6ca9d43c782e0b",
       "width": 2048
     },
     {
-      "bytes": 166268,
-      "camera_distance_applied": 26.970813751220703,
-      "camera_distance_requested": 26.970813751220703,
+      "bytes": 4770716,
+      "camera_distance_applied": 26.968109130859375,
+      "camera_distance_requested": 26.968109130859375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.00045490264892578125,
-        7.503041744232178,
-        -0.005135059356689453
+        0.0029366016387939453,
+        7.503967761993408,
+        -0.006314516067504883
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "405469256fcd947523ed7fb142999daa5200c5564bbf4f2aa6f3b675150c2eb0",
+      "sha256": "a3a374c2e0617cedf8ed94581527619f6b9964c27cead3d62938c91da45bee1d",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-26",
-  "slug": "archontophoenix-cunninghamiana",
-  "inspected_by_generator": false
+  ]
 }
