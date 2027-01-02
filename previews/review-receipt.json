@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1402432,
-    "path": "\\\\?\\C:\\github\\eco-intent\\archontophoenix-cunninghamiana\\dist\\archontophoenix-cunninghamiana-pbr.10d",
+    "path": "archontophoenix-cunninghamiana/dist/archontophoenix-cunninghamiana-pbr.10d",
     "sha256": "abec49c224692d11e0cb4d93485d94e5420069ffb2c333bb91e978db62a9e04a"
   },
   "textures": {
     "asset_key": "outputs/archontophoenix-cunninghamiana-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\archontophoenix-cunninghamiana\\dist\\archontophoenix-cunninghamiana.hmc",
+    "hmc_path": "archontophoenix-cunninghamiana/dist/archontophoenix-cunninghamiana.hmc",
     "hmc_sha256": "64f181d62e58d2b92d6defded8ef2aa7c4afe5fc652ffd81257defb5cd751b5a",
     "requested": 2,
     "resident": 2
